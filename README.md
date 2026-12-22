@@ -343,4 +343,4 @@ whose Total Finances are up to USD 5,000,000, provided you tell us at developers
 above that it needs a commercial license. [COMMERCIAL-LICENSE.md](./COMMERCIAL-LICENSE.md) says
 it in plain words. Each version becomes Apache-2.0 four years after its release. Versions
 published as `@softseco/confidential-transfers` (up to 3.3.0) and `softseco-confidential-transfers`
-(up to 3.0.0) remain available under Apache-2.0 at github.com/softseco/confidential-sdk.
+(up to 3.0.0) were released under Apache-2.0.
