@@ -193,4 +193,4 @@ together or not at all.
 Business Source License 1.1, the same as the TypeScript package; see
 [LICENSE](https://github.com/softseco/arcantis/blob/main/rust/LICENSE) and, in plain words,
 [COMMERCIAL-LICENSE.md](https://github.com/softseco/arcantis/blob/main/COMMERCIAL-LICENSE.md). Versions published as
-`softseco-confidential-transfers` (up to 3.0.0) remain available under Apache-2.0.
+`softseco-confidential-transfers` (up to 3.0.0) were released under Apache-2.0.
