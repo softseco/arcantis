@@ -7,13 +7,9 @@ ignore = [
   # solana-program. Arcantis never signs with or recovers secp256k1 keys. The fix is in 0.7, which
   # k256 0.13 does not accept.
   "RUSTSEC-2026-0387",
-  # zstd 0.13.3 and zstd-safe 7.3, through solana-account-decoder-client-types, which decompresses
-  # base64+zstd account data from the RPC. 0391 needs a reused decompression context; the decoder
-  # makes a new one for every account. 0398 is in the seekable format, which is not used. 0403
-  # (legacy-format streaming decompression) is reachable only through a malicious RPC, which the
-  # threat model already treats as untrusted. Fixed in zstd 0.14 and zstd-safe 8, which the
-  # Solana 4.0 crates do not accept yet.
-  "RUSTSEC-2026-0391",
-  "RUSTSEC-2026-0398",
-  "RUSTSEC-2026-0403",
+  # curve25519-dalek 4.1.3, wrong results from the AVX-512 backend, through the Solana crates and
+  # the confidential-transfer proof generation. In 4.x that backend is compiled only with a nightly
+  # compiler; Arcantis builds on stable Rust (rust-version 1.89), where the serial or AVX2 backend
+  # is used, and those are not affected. Fixed in 5.1, which the Solana crates do not accept yet.
+  "RUSTSEC-2026-0620",
 ]
